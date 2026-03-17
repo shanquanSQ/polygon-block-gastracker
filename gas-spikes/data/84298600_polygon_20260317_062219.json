@@ -1,0 +1,248 @@
+[
+  {
+    "block_height": "84298300",
+    "timestamp": "Mar-17-2026 03:03:53 AM +UTC",
+    "unix_time": 1773716633,
+    "base_fee_per_gas": "0.000000099726201719 POL"
+  },
+  {
+    "block_height": "84298315",
+    "timestamp": "Mar-17-2026 03:04:23 AM +UTC",
+    "unix_time": 1773716663,
+    "base_fee_per_gas": "0.000000099621034204 POL"
+  },
+  {
+    "block_height": "84298330",
+    "timestamp": "Mar-17-2026 03:04:53 AM +UTC",
+    "unix_time": 1773716693,
+    "base_fee_per_gas": "0.000000099682973777 POL"
+  },
+  {
+    "block_height": "84298345",
+    "timestamp": "Mar-17-2026 03:05:23 AM +UTC",
+    "unix_time": 1773716723,
+    "base_fee_per_gas": "0.000000100752794119 POL"
+  },
+  {
+    "block_height": "84298360",
+    "timestamp": "Mar-17-2026 03:05:53 AM +UTC",
+    "unix_time": 1773716753,
+    "base_fee_per_gas": "0.000000100330401887 POL"
+  },
+  {
+    "block_height": "84298375",
+    "timestamp": "Mar-17-2026 03:06:23 AM +UTC",
+    "unix_time": 1773716783,
+    "base_fee_per_gas": "0.00000009999332833 POL"
+  },
+  {
+    "block_height": "84298390",
+    "timestamp": "Mar-17-2026 03:06:53 AM +UTC",
+    "unix_time": 1773716813,
+    "base_fee_per_gas": "0.000000100405229542 POL"
+  },
+  {
+    "block_height": "84298405",
+    "timestamp": "Mar-17-2026 03:07:23 AM +UTC",
+    "unix_time": 1773716843,
+    "base_fee_per_gas": "0.000000100300757476 POL"
+  },
+  {
+    "block_height": "84298420",
+    "timestamp": "Mar-17-2026 03:07:53 AM +UTC",
+    "unix_time": 1773716873,
+    "base_fee_per_gas": "0.000000100364255211 POL"
+  },
+  {
+    "block_height": "84298435",
+    "timestamp": "Mar-17-2026 03:08:23 AM +UTC",
+    "unix_time": 1773716903,
+    "base_fee_per_gas": "0.000000099863137797 POL"
+  },
+  {
+    "block_height": "84298450",
+    "timestamp": "Mar-17-2026 03:08:53 AM +UTC",
+    "unix_time": 1773716933,
+    "base_fee_per_gas": "0.000000100700827667 POL"
+  },
+  {
+    "block_height": "84298465",
+    "timestamp": "Mar-17-2026 03:09:23 AM +UTC",
+    "unix_time": 1773716963,
+    "base_fee_per_gas": "0.000000100529478373 POL"
+  },
+  {
+    "block_height": "84298480",
+    "timestamp": "Mar-17-2026 03:09:53 AM +UTC",
+    "unix_time": 1773716993,
+    "base_fee_per_gas": "0.000000100195199109 POL"
+  },
+  {
+    "block_height": "84298495",
+    "timestamp": "Mar-17-2026 03:10:23 AM +UTC",
+    "unix_time": 1773717023,
+    "base_fee_per_gas": "0.000000103863422673 POL"
+  },
+  {
+    "block_height": "84298510",
+    "timestamp": "Mar-17-2026 03:10:53 AM +UTC",
+    "unix_time": 1773717053,
+    "base_fee_per_gas": "0.000000106829687335 POL"
+  },
+  {
+    "block_height": "84298525",
+    "timestamp": "Mar-17-2026 03:11:23 AM +UTC",
+    "unix_time": 1773717083,
+    "base_fee_per_gas": "0.000000109354464788 POL"
+  },
+  {
+    "block_height": "84298540",
+    "timestamp": "Mar-17-2026 03:11:53 AM +UTC",
+    "unix_time": 1773717113,
+    "base_fee_per_gas": "0.000000105938867851 POL"
+  },
+  {
+    "block_height": "84298555",
+    "timestamp": "Mar-17-2026 03:12:23 AM +UTC",
+    "unix_time": 1773717143,
+    "base_fee_per_gas": "0.000000100274071311 POL"
+  },
+  {
+    "block_height": "84298570",
+    "timestamp": "Mar-17-2026 03:12:53 AM +UTC",
+    "unix_time": 1773717173,
+    "base_fee_per_gas": "0.000000100409669806 POL"
+  },
+  {
+    "block_height": "84298585",
+    "timestamp": "Mar-17-2026 03:13:23 AM +UTC",
+    "unix_time": 1773717203,
+    "base_fee_per_gas": "0.000000098031968374 POL"
+  },
+  {
+    "block_height": "84298600",
+    "timestamp": "Mar-17-2026 03:13:53 AM +UTC",
+    "unix_time": 1773717233,
+    "base_fee_per_gas": "0.000000092737357857 POL"
+  },
+  {
+    "block_height": "84298615",
+    "timestamp": "Mar-17-2026 03:14:23 AM +UTC",
+    "unix_time": 1773717263,
+    "base_fee_per_gas": "0.000000089284714643 POL"
+  },
+  {
+    "block_height": "84298630",
+    "timestamp": "Mar-17-2026 03:14:53 AM +UTC",
+    "unix_time": 1773717293,
+    "base_fee_per_gas": "0.000000083081515875 POL"
+  },
+  {
+    "block_height": "84298645",
+    "timestamp": "Mar-17-2026 03:15:23 AM +UTC",
+    "unix_time": 1773717323,
+    "base_fee_per_gas": "0.000000090894747548 POL"
+  },
+  {
+    "block_height": "84298660",
+    "timestamp": "Mar-17-2026 03:15:53 AM +UTC",
+    "unix_time": 1773717353,
+    "base_fee_per_gas": "0.000000097646556782 POL"
+  },
+  {
+    "block_height": "84298675",
+    "timestamp": "Mar-17-2026 03:16:23 AM +UTC",
+    "unix_time": 1773717383,
+    "base_fee_per_gas": "0.000000099565290546 POL"
+  },
+  {
+    "block_height": "84298690",
+    "timestamp": "Mar-17-2026 03:16:53 AM +UTC",
+    "unix_time": 1773717413,
+    "base_fee_per_gas": "0.000000096888503982 POL"
+  },
+  {
+    "block_height": "84298705",
+    "timestamp": "Mar-17-2026 03:17:23 AM +UTC",
+    "unix_time": 1773717443,
+    "base_fee_per_gas": "0.000000098207940677 POL"
+  },
+  {
+    "block_height": "84298720",
+    "timestamp": "Mar-17-2026 03:17:53 AM +UTC",
+    "unix_time": 1773717473,
+    "base_fee_per_gas": "0.000000101320552701 POL"
+  },
+  {
+    "block_height": "84298735",
+    "timestamp": "Mar-17-2026 03:18:23 AM +UTC",
+    "unix_time": 1773717503,
+    "base_fee_per_gas": "0.000000100291567277 POL"
+  },
+  {
+    "block_height": "84298750",
+    "timestamp": "Mar-17-2026 03:18:53 AM +UTC",
+    "unix_time": 1773717533,
+    "base_fee_per_gas": "0.000000100480583623 POL"
+  },
+  {
+    "block_height": "84298765",
+    "timestamp": "Mar-17-2026 03:19:23 AM +UTC",
+    "unix_time": 1773717563,
+    "base_fee_per_gas": "0.000000101777682357 POL"
+  },
+  {
+    "block_height": "84298780",
+    "timestamp": "Mar-17-2026 03:19:53 AM +UTC",
+    "unix_time": 1773717593,
+    "base_fee_per_gas": "0.000000100915766564 POL"
+  },
+  {
+    "block_height": "84298795",
+    "timestamp": "Mar-17-2026 03:20:23 AM +UTC",
+    "unix_time": 1773717623,
+    "base_fee_per_gas": "0.000000100700546826 POL"
+  },
+  {
+    "block_height": "84298810",
+    "timestamp": "Mar-17-2026 03:20:53 AM +UTC",
+    "unix_time": 1773717653,
+    "base_fee_per_gas": "0.000000099926015864 POL"
+  },
+  {
+    "block_height": "84298825",
+    "timestamp": "Mar-17-2026 03:21:23 AM +UTC",
+    "unix_time": 1773717683,
+    "base_fee_per_gas": "0.000000099897412478 POL"
+  },
+  {
+    "block_height": "84298840",
+    "timestamp": "Mar-17-2026 03:21:53 AM +UTC",
+    "unix_time": 1773717713,
+    "base_fee_per_gas": "0.000000101022085625 POL"
+  },
+  {
+    "block_height": "84298855",
+    "timestamp": "Mar-17-2026 03:22:23 AM +UTC",
+    "unix_time": 1773717743,
+    "base_fee_per_gas": "0.000000101844995202 POL"
+  },
+  {
+    "block_height": "84298870",
+    "timestamp": "Mar-17-2026 03:22:53 AM +UTC",
+    "unix_time": 1773717773,
+    "base_fee_per_gas": "0.0000000995163405 POL"
+  },
+  {
+    "block_height": "84298885",
+    "timestamp": "Mar-17-2026 03:23:23 AM +UTC",
+    "unix_time": 1773717803,
+    "base_fee_per_gas": "0.000000099581269656 POL"
+  },
+  {
+    "block_height": "84298900",
+    "timestamp": "Mar-17-2026 03:23:53 AM +UTC",
+    "unix_time": 1773717833,
+    "base_fee_per_gas": "0.000000099871038803 POL"
+  }
+]
